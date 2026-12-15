@@ -5,7 +5,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/bpinchuk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Languages-English%20%C2%B7%20Deutsch-57606a?style=flat-square" alt="English, Deutsch">
+  <img src="https://img.shields.io/badge/Languages-English%20%C2%B7%20Deutsch%20%C2%B7%20Ukrainian%20%C2%B7%20Russian-57606a?style=flat-square" alt="English, Deutsch, Ukrainian, Russian">
 </p>
 
 I build trading research systems in Python and Rust. Since June 2026 I develop them together with coding agents (Codex and Claude Code), and I publish the tooling that keeps this work reproducible.
