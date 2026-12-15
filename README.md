@@ -72,6 +72,10 @@ Since 2019 I have worked on independent trading research and development: REST a
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
 </p>
 
+## Writing
+
+- [Rebuilding quant research around coding agents](https://www.linkedin.com/feed/update/urn:li:share:7538481872499019776/), LinkedIn, December 2026. What changed when we moved our research to coding agents, and why research-agent-harness exists.
+
 ## Contact
 
 Happy to talk about AI agents in engineering teams, reproducible research tooling and trading systems. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/bpinchuk).
