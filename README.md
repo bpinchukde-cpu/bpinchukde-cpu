@@ -74,7 +74,7 @@ Since 2019 I have worked on independent trading research and development: REST a
 
 ## Writing
 
-- [Rebuilding quant research around coding agents](https://www.linkedin.com/feed/update/urn:li:share:7538481872499019776/), LinkedIn, December 2026. What changed when we moved our research to coding agents, and why research-agent-harness exists.
+- [What changed when we moved quant research to coding agents](https://www.linkedin.com/pulse/what-changed-when-we-moved-quant-research-coding-agents-pinchuk-n8pqe) · LinkedIn, December 2026
 
 ## Contact
 
