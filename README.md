@@ -10,7 +10,7 @@
 
 I build trading research systems in Python and Rust. Since June 2026 I develop them together with coding agents (Codex and Claude Code), and I publish the tooling that keeps this work reproducible.
 
-Since 2019 I have worked on independent trading research and development: REST and WebSocket adapters for eight exchanges, a Parquet market data store, a backtester, a risk module and a Rust execution engine with order reconciliation. About 6,000 commits and over 1,000 tests in the Rust engine. M.Sc. in Industrial Management, thesis on algorithmic crypto trading and model validation.
+Since 2019 I have worked on quantitative trading research and development at FOBS Asset Management, where I am a founding and managing partner: REST and WebSocket adapters for eight exchanges, a Parquet market data store, a backtester, a risk module and a Rust execution engine with order reconciliation. About 6,000 commits since June 2026 and over 1,000 tests in the Rust engine. M.Sc. in Industrial Management, thesis on algorithmic crypto trading and model validation.
 
 ## Open source
 
