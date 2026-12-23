@@ -19,7 +19,7 @@ Since 2019 I have worked on quantitative trading research and development at FOB
     <td width="33%" valign="top">
       <a href="https://github.com/bpinchukde-cpu/research-agent-harness"><b>research-agent-harness</b></a><br>
       <sub>Python · MCP · Docker</sub><br><br>
-      Coding agents (Claude Code, Codex, Cursor) freeze a research task, rerun the committed code offline in a fence (macOS sandbox or read-only Docker without network) and record reviews bound to sha256 receipts. Agents cannot approve their own results.
+      Coding agents (Claude Code, Codex, Grok Build) freeze a research task, rerun the committed code offline in a fence (macOS sandbox or read-only Docker without network) and record reviews bound to sha256 receipts. Agents cannot approve their own results.
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/bpinchukde-cpu/agent-harness"><b>agent-harness</b></a><br>
