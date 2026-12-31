@@ -24,7 +24,7 @@ Since 2019 I have worked on quantitative trading research and development at FOB
     <td width="33%" valign="top">
       <a href="https://github.com/bpinchukde-cpu/agent-harness"><b>agent-harness</b></a><br>
       <sub>Codex · Claude Code · Docker</sub><br><br>
-      Several coding agents on one codebase: shared rules, handoffs, scheduled runs with owner gates, isolated execution and measured token costs. Uncached input per model call went down by 64 %.
+      Several coding agents on one codebase: shared rules, handoffs, scheduled runs with owner gates, isolated execution and measured token costs. Uncached input per model call went down by about half.
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/bpinchukde-cpu/exchange-sandbox"><b>exchange-sandbox</b></a><br>
